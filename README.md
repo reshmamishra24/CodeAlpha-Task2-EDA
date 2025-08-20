@@ -1,15 +1,14 @@
 # 📝 Task 2 - Exploratory Data Analysis (EDA)
 
 ## 📌 Project Overview
-This project is part of my internship tasks.  
-In this task, I performed Exploratory Data Analysis (EDA) on a given dataset to identify patterns, trends, and insights.  
-The main goal was to understand the dataset, clean it, and generate meaningful observations that can help in decision-making.
+This is my second task of the Data Analytics Internship at CodeAlpha.
+In this task, I performed Exploratory Data Analysis (EDA) on the dataset which i had created in Task-1 (WebScraping).
 
 ---
 
 ## 📂 Dataset
-- It contains multiple features/columns that were analyzed.  
-- Before analysis, missing values and duplicate records were handled.
+- Raw Data : books_data.csv (from Task-1).
+- Cleaned Data : cleaned_books_data.csv
 
 ---
 
